@@ -1,8 +1,10 @@
 import os
 
+# More specific than a generic low-balance joke: the purchase demotes
+# the balance itself, which gives the account a wounded, personal voice.
 LINE = (
-    "It's your bank account. You just bought something at 2 A.M. again. "
-    "I am not angry, I am just very low."
+    "Hi, it's your balance \u2014 that 2 A.M. impulse buy just demoted me "
+    "from emergency fund to emotional support number. Sleep on the next one."
 )
 
 
