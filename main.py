@@ -3,8 +3,9 @@ import os
 # More specific than a generic low-balance joke: the purchase demotes
 # the balance itself, which gives the account a wounded, personal voice.
 LINE = (
-    "Hi, it's your balance \u2014 that 2 A.M. impulse buy just demoted me "
-    "from emergency fund to emotional support number. Sleep on the next one."
+    "Hi, it's your balance. That $89.99 'limited edition' thing at 2 A.M. "
+    "just demoted me from emergency fund to emotional support number. "
+    "Please dream-shop instead."
 )
 
 
